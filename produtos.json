@@ -26,7 +26,9 @@
             "Enalapril 20mg",
             "Furosemida 40mg",
             "bepanthene plus 100g",
-            "Stesolid 10mg/2.5ml (5 bisnagas)"
+            "Stesolid 10mg/2.5ml (5 bisnagas)",
+            "Lactulose Generis 200ml",
+            "Primperan 200ml"
           ]
         }
       ]
@@ -37,12 +39,13 @@
         {
           "nome": "Sem categoria",
           "produtos": [
-            "Galliprant 60mg",
             "Leukoplast universal tape 10cm x 9.2m",
             "Omniflora saquetas",
             "Itrafungol",
-            "Omnimatrix 60g OU 250ml ??????",
-            "Engemicina"
+            "Omnimatrix 250ml",
+            "Engemicina",
+            "Malaseb",
+            "Stomodine F"
           ]
         },
         {
@@ -76,10 +79,10 @@
           "nome": "Suplementos/Vitaminas",
           "produtos": [
             "Wevit 100g",
-            "Wehemo",
             "Karsivan 50mg",
             "Weconfort suspensão oral 30ml",
-            "Virbac nutri-plus gel 120g"
+            "Virbac nutri-plus gel 120g",
+            "Impromune 30ml"
           ]
         },
         {
@@ -92,9 +95,10 @@
             "Frontline spray 250ml",
             "Nextguard combo gatos 2.5 a 7.5kg",
             "Simparica 10-20kg",
-            "Milbeguard duo 40mg/10mg",
-            "Sorofen duo",
-            "Heartguard 12-22kg"
+            "Milbeguard duo 4mg/10mg",
+            "Milprazon 16mg/40mg",
+            "Heartguard 12-22kg",
+            "Nexgard cães 10-25kg"
           ]
         },
         {
@@ -114,14 +118,15 @@
           "nome": "Anti-inflamatório",
           "produtos": [
             "Meloxidyl 0.5mg/ml, 15ml",
-            "Onsior 40mg"
+            "Robexenera 40mg",
+            "Robexenera 6mg",
           ]
         },
         {
           "nome": "Seringas",
           "produtos": [
-            "Seringas krusse 1ml",
-            "Seringas krusse 3ml??????"
+            "Seringas 1ml",
+            "Seringas 2/3ml"
           ]
         }
       ]
