@@ -27,8 +27,10 @@
             "Furosemida 40mg",
             "bepanthene plus 100g",
             "Stesolid 10mg/2.5ml (5 bisnagas)",
+            "Stesolid 5mg/2.5ml (5 bisnagas)",
             "Lactulose Generis 200ml",
-            "Primperan 200ml"
+            "Primperan 200ml",
+            "Betadine 500ml"
           ]
         }
       ]
@@ -45,7 +47,12 @@
             "Omnimatrix 250ml",
             "Engemicina",
             "Malaseb",
-            "Stomodine F"
+            "Stomodine F",
+            "Spizobactin 750.000 UI/125 mg",
+            "Stomorgyl 10",
+            "Aureodermil",
+            "Modulis 100mg/ml",
+            "Hidratop"
           ]
         },
         {
@@ -69,7 +76,7 @@
         {
           "nome": "Ouvidos",
           "produtos": [
-            "Marbogen complex",
+            "Otomicol",
             "Neptra",
             "Oridermyl",
             "Omniotic 120ml"
@@ -81,6 +88,7 @@
             "Wevit 100g",
             "Karsivan 50mg",
             "Weconfort suspensão oral 30ml",
+            "ProtecSativa",
             "Virbac nutri-plus gel 120g",
             "Impromune 30ml"
           ]
@@ -91,11 +99,11 @@
             "Zikyall (cães pequenos/médios)",
             "Zikyall (cães grandes)",
             "Telmin",
-            "Bravecto 2-8kg",
+            "Bravecto gatos 2-8kg",
             "Frontline spray 250ml",
             "Nextguard combo gatos 2.5 a 7.5kg",
             "Simparica 10-20kg",
-            "Milbeguard duo 4mg/10mg",
+            "Milprazon 4mg/10mg",
             "Milprazon 16mg/40mg",
             "Heartguard 12-22kg",
             "Nexgard cães 10-25kg"
@@ -119,6 +127,7 @@
           "produtos": [
             "Meloxidyl 0.5mg/ml, 15ml",
             "Robexenera 40mg",
+            "Robexenera 10mg",
             "Robexenera 6mg"
           ]
         },
